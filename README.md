@@ -23,3 +23,27 @@ A Java-based desktop application built to simulate and manage hospital workflows
 1. Clone this repository to your local machine:
    ```bash
    git clone [https://github.com/farrukhshahid25/Hospital-Management-System.git](https://github.com/farrukhshahid25/Hospital-Management-System.git)
+   ```
+2. Open the folder and compile all the files:
+   ```bash
+   javac -d out *.java
+   ```
+3. Run the program:
+   ```bash
+   java -cp out hospital.Main
+   ```
+
+You need Java 17 or newer. No database is needed, data is saved in a local
+`hospital_data.dat` file when you press Save Data.
+
+## Project Files
+
+* `Main.java` - starting point of the program
+* `HospitalGUI.java` - main window, buttons and patient table
+* `HospitalService.java` - register, treat, search, undo, save and load
+* `HospitalData.java` - patients, queues, beds and disease information
+* `Patient.java` - one admitted patient
+* `TreatmentRecord.java` - record of a treated patient
+* `Department.java` - the three wards, OPD, ER and ICU
+* `AuditLogger.java` - simple log of every action
+* `Utils.java` - small helper methods
